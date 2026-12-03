@@ -244,22 +244,31 @@ Key KPIs and visualizations:
 
 The following screenshots showcase the four interactive Power BI dashboard pages developed for this project.
 
+## 7. Power BI Dashboard Screenshots
+
 ### Page 1 – Hospital Overview
 
-\<p align="center">   \<img src="powerbi/screenshot/01_hospital_overview\.png" width="100%" alt="Hospital Overview Dashboard"> \</p>
+<p align="center">
+  <img src="./powerbi/screenshot/01_hospital_overview.png" width="100%" alt="Hospital Overview Dashboard">
+</p>
 
 ### Page 2 – Patient & Disease Analytics
 
-\<p align="center">   \<img src="powerbi/screenshot/02_patient_disease_analytics.png" width="100%" alt="Patient and Disease Analytics Dashboard"> \</p>
+<p align="center">
+  <img src="./powerbi/screenshot/02_patient_disease_analytics.png" width="100%" alt="Patient and Disease Analytics Dashboard">
+</p>
 
 ### Page 3 – Encounter Analytics
 
-\<p align="center">   \<img src="powerbi/screenshot/03_encounter_analytics.png" width="100%" alt="Encounter Analytics Dashboard"> \</p>
+<p align="center">
+  <img src="./powerbi/screenshot/03_encounter_analytics.png" width="100%" alt="Encounter Analytics Dashboard">
+</p>
 
 ### Page 4 – Financial Analytics
 
-\<p align="center">   \<img src="powerbi/screenshot/04_financial_analytics.png" width="100%" alt="Financial Analytics Dashboard"> \</p>
-
+<p align="center">
+  <img src="./powerbi/screenshot/04_financial_analytics.png" width="100%" alt="Financial Analytics Dashboard">
+</p>
 ## 8. Key Analytical Findings
 
 The following figures were confirmed during PostgreSQL analysis:
