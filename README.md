@@ -1,9 +1,9 @@
 # Healthcare Data Analytics – Hospital Performance & Patient Management
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791?logo=postgresql)
-![Power BI](https://img.shields.io/badge/Visualization-Power%20BI-F2C811?logo=powerbi)
-![Status](https://img.shields.io/badge/Project-Completed-success)
+
+
+\
+
 
 ## 👨‍💻 Author
 
@@ -27,8 +27,6 @@ Using Python for data preprocessing, PostgreSQL for database management, SQL for
 
 ## 2. Project Objectives
 
-The primary objectives of this project are:
-
 - Analyze patient demographics, including gender and geographical distribution.
 - Understand the distribution of recorded medical conditions.
 - Evaluate patient encounter patterns and visit frequency.
@@ -39,31 +37,26 @@ The primary objectives of this project are:
 
 ## 3. Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| Python | Data preprocessing and exploratory analysis |
-| Pandas | Data manipulation and cleaning |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| PostgreSQL | Relational database management |
-| SQL | Data querying and analytical views |
-| Power BI | Interactive dashboard development |
-| Jupyter Notebook | Data analysis and documentation |
+| Technology       | Purpose                                     |
+| ---------------- | ------------------------------------------- |
+| Python           | Data preprocessing and exploratory analysis |
+| Pandas           | Data manipulation and cleaning              |
+| NumPy            | Numerical operations                        |
+| Matplotlib       | Data visualization                          |
+| Seaborn          | Statistical visualization                   |
+| PostgreSQL       | Relational database management              |
+| SQL              | Data querying and analytical views          |
+| Power BI         | Interactive dashboard development           |
+| Jupyter Notebook | Data analysis and documentation             |
 
 ### Why These Technologies Were Used
 
-**Python:** Used to inspect, clean, transform, and analyze healthcare datasets before database integration.
-
-**Pandas and NumPy:** Used for handling missing values, duplicate records, date conversions, data transformations, and numerical calculations.
-
-**Matplotlib and Seaborn:** Used to visualize patient distributions, condition frequencies, and healthcare trends during exploratory data analysis.
-
-**PostgreSQL:** Used to store structured healthcare datasets and organize information across relational tables.
-
-**SQL:** Used to create analytical queries, aggregate healthcare records, calculate patient-level statistics, and build reusable database views.
-
-**Power BI:** Used to develop interactive dashboards that present healthcare insights through KPI cards, charts, filters, and slicers.
+- **Python:** Used to inspect, clean, transform, and analyze healthcare datasets.
+- **Pandas and NumPy:** Used for missing-value analysis, duplicate handling, date conversions, and data transformations.
+- **Matplotlib and Seaborn:** Used to visualize patient distributions, condition frequencies, and healthcare trends.
+- **PostgreSQL:** Used to store structured healthcare datasets and organize information across relational tables.
+- **SQL:** Used to create analytical queries, aggregate healthcare records, and build reusable database views.
+- **Power BI:** Used to develop interactive dashboards with KPI cards, charts, filters, and slicers.
 
 ## 4. Dataset Description
 
@@ -73,15 +66,15 @@ Synthea is a synthetic patient generator that produces realistic but artificial 
 
 The project uses datasets containing information such as:
 
-| Dataset | Description |
-|---|---|
-| Patients | Patient demographics and identification |
-| Encounters | Healthcare visits and encounter details |
-| Conditions | Recorded medical and other condition records |
-| Medications | Medication-related information |
-| Procedures | Healthcare procedures |
-| Observations | Clinical observations |
-| Claims | Healthcare claim information |
+| Dataset             | Description                                   |
+| ------------------- | --------------------------------------------- |
+| Patients            | Patient demographics and identification       |
+| Encounters          | Healthcare visits and encounter details       |
+| Conditions          | Recorded medical and other condition records  |
+| Medications         | Medication-related information                |
+| Procedures          | Healthcare procedures                         |
+| Observations        | Clinical observations                         |
+| Claims              | Healthcare claim information                  |
 | Claims Transactions | Charges, payments, adjustments, and transfers |
 
 The exact availability of datasets depends on the downloaded Synthea export.
@@ -90,32 +83,30 @@ The exact availability of datasets depends on the downloaded Synthea export.
 
 ## 5. Project Workflow
 
-The project was developed through the following phases.
-
 ### Phase 1 – Data Understanding
 
-- Inspected the available healthcare CSV files.
+- Inspected available healthcare CSV files.
 - Examined dataset dimensions, column names, and data types.
 - Identified missing values and duplicate records.
 - Evaluated the structure and relationships between datasets.
 
-**Outcome:** Developed an understanding of the available healthcare data and identified the datasets required for analysis.
+**Outcome:** Developed an understanding of the healthcare data and identified datasets required for analysis.
 
 ### Phase 2 – Data Cleaning and Preprocessing
 
-- Standardized column names for consistent database integration.
+- Standardized column names.
 - Identified and handled exact duplicate records.
 - Converted date columns into appropriate datetime formats.
 - Examined missing values and maintained relevant clinical information.
 - Prepared cleaned datasets for further analysis.
 
-**Outcome:** Created structured and cleaned datasets suitable for exploratory analysis and database loading.
+**Outcome:** Created structured datasets suitable for exploratory analysis and database loading.
 
 ### Phase 3 – Exploratory Data Analysis (EDA)
 
 Performed exploratory analysis using Python, Pandas, Matplotlib, and Seaborn.
 
-Key analysis areas included:
+Key analysis areas:
 
 - Patient gender distribution.
 - Patient age distribution.
@@ -134,7 +125,7 @@ Key analysis areas included:
 - Loaded cleaned healthcare datasets into PostgreSQL.
 - Organized patient, encounter, condition, and claims information into separate tables.
 - Used SQLAlchemy and Python for database integration.
-- Verified the imported tables and records.
+- Verified imported tables and records.
 
 **Outcome:** Established a centralized relational database for healthcare analytics.
 
@@ -142,7 +133,7 @@ Key analysis areas included:
 
 Developed SQL queries and analytical views to extract meaningful information.
 
-Key analytical areas included:
+Key analytical areas:
 
 - Total patient count.
 - Total healthcare encounters.
@@ -249,24 +240,44 @@ Key KPIs and visualizations:
 
 **Financial Note:** Charges, payments, adjustments, transfers, and outstanding amounts represent different transaction measures. They should not be combined indiscriminately.
 
-## 7. Key Analytical Findings
+## 7. Power BI Dashboard Screenshots
 
-The following figures were confirmed during the PostgreSQL analysis:
+The following screenshots showcase the four interactive Power BI dashboard pages developed for this project.
 
-| Metric | Result |
-|---|---:|
-| Total Patients | 112 |
-| Total Encounters | 7,548 |
-| Total Condition Records | 4,017 |
-| Male Patients | 67 |
-| Female Patients | 45 |
-| Average Encounters per Patient | 67.39 |
-| Minimum Encounters per Patient | 10 |
-| Maximum Encounters per Patient | 740 |
+### Page 1 – Hospital Overview
+
+\<p align="center">   \<img src="powerbi/screenshot/01_hospital_overview\.png" width="100%" alt="Hospital Overview Dashboard"> \</p>
+
+### Page 2 – Patient & Disease Analytics
+
+\<p align="center">   \<img src="powerbi/screenshot/02_patient_disease_analytics.png" width="100%" alt="Patient and Disease Analytics Dashboard"> \</p>
+
+### Page 3 – Encounter Analytics
+
+\<p align="center">   \<img src="powerbi/screenshot/03_encounter_analytics.png" width="100%" alt="Encounter Analytics Dashboard"> \</p>
+
+### Page 4 – Financial Analytics
+
+\<p align="center">   \<img src="powerbi/screenshot/04_financial_analytics.png" width="100%" alt="Financial Analytics Dashboard"> \</p>
+
+## 8. Key Analytical Findings
+
+The following figures were confirmed during PostgreSQL analysis:
+
+| Metric                         | Result |
+| ------------------------------ | -----: |
+| Total Patients                 |    112 |
+| Total Encounters               |  7,548 |
+| Total Condition Records        |  4,017 |
+| Male Patients                  |     67 |
+| Female Patients                |     45 |
+| Average Encounters per Patient |  67.39 |
+| Minimum Encounters per Patient |     10 |
+| Maximum Encounters per Patient |    740 |
 
 These figures describe the dataset used in this project and are not real-world hospital statistics.
 
-## 8. Project Folder Structure
+## 9. Project Folder Structure
 
 ```text
 Healthcare_Data_Analytics/
@@ -293,14 +304,18 @@ Healthcare_Data_Analytics/
 │
 ├── powerbi/
 │   ├── Healthcare_Analytics_Dashboard.pbix
-│   └── screenshots/
+│   └── screenshot/
+│       ├── 01_hospital_overview.png
+│       ├── 02_patient_disease_analytics.png
+│       ├── 03_encounter_analytics.png
+│       └── 04_financial_analytics.png
 │
 ├── README.md
 ├── requirements.txt
 └── .gitignore
 ```
 
-## 9. Installation and Execution
+## 10. Installation and Execution
 
 ### Step 1 – Clone the Repository
 
@@ -352,7 +367,7 @@ pip install -r requirements.txt
 - Open the dashboard file from the `powerbi/` directory.
 - Refresh the data if required.
 
-## 10. Important Analytical Limitations
+## 11. Important Analytical Limitations
 
 - The dataset is synthetic and should not be interpreted as actual hospital operational data.
 - Recorded conditions may include social, administrative, and care-related records in addition to clinical diagnoses.
@@ -361,7 +376,7 @@ pip install -r requirements.txt
 - The availability of financial information depends on the claims transaction records.
 - The financial dashboard represents available synthetic transaction data rather than verified hospital revenue or profitability.
 
-## 11. Future Enhancements
+## 12. Future Enhancements
 
 Potential improvements include:
 
@@ -373,7 +388,7 @@ Potential improvements include:
 - Deploying dashboards through Power BI Service.
 - Building a healthcare analytics application using Streamlit.
 
-## 12. Conclusion
+## 13. Conclusion
 
 This project demonstrates an end-to-end healthcare data analytics workflow, covering data understanding, preprocessing, exploratory analysis, PostgreSQL integration, SQL-based analysis, and interactive Power BI dashboard development.
 
@@ -385,8 +400,8 @@ By combining Python, SQL, PostgreSQL, and Power BI, the project transforms synth
 
 **Vikrant Patel**
 
-- GitHub: https://github.com/VikrantPatel2
-- LinkedIn: https://www.linkedin.com/in/vikrant-patel-8a5032286/
+- GitHub: [VikrantPatel2](https://github.com/VikrantPatel2)
+- LinkedIn: [Vikrant Patel](https://www.linkedin.com/in/vikrant-patel-8a5032286/)
 
 **Project:** Healthcare Data Analytics – Hospital Performance & Patient Management
 
